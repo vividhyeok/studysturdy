@@ -226,8 +226,86 @@ export const episode3Strips: Strip[] = [
   }
 ];
 
-export const episode4Strips: Strip[] = [{
-  id: 'ep04-01', image: '/art/ep04-01.webp', width: 724, height: 2172, panelCount: 4,
-  alt: '1,000주 중 500주와 501주의 차이를 고민하는 창업자들 앞에 파도유통을 대표하는 서진이 찾아온다.',
-  transcript: '한 주 차이인데 왜 굳이 더 달래? 지분은 제 개인 이름이 아니라 파도유통이 받습니다.'
+export const episode4Strips: Strip[] = [
+  {
+    "id": "ep04-01",
+    "image": "/art/ep04-01.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "파도유통의 서진이 지분을 받는 주체를 밝힌다.",
+    "transcript": "한 주 차이인데 왜 굳이 더 달래? 지분은 제 개인 이름이 아니라 파도유통이 받습니다."
+  },
+  {
+    "id": "ep04-02",
+    "image": "/art/ep04-02.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "유통망 연결을 조건으로 투자 협상이 시작된다.",
+    "transcript": "그게 왜 오백 한 주예요?"
+  },
+  {
+    "id": "ep04-03",
+    "image": "/art/ep04-03.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "500주와 501주의 비율을 상법 제342조의2 기준과 대조한다.",
+    "transcript": "500주 = 50%. 501주 = 50.1%. 발행주식총수의 50% 초과."
+  },
+  {
+    "id": "ep04-04",
+    "image": "/art/ep04-04.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "모회사 주식 취득 제한과 실제 경영 영향력의 차이를 짚는다.",
+    "transcript": "자회사가 되면 모회사 주식 취득에 제한이 생기잖아요."
+  },
+  {
+    "id": "ep04-05",
+    "image": "/art/ep04-05.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "세 사람은 파도유통에 500주까지만 주기로 한다.",
+    "transcript": "오백 주까지요."
+  },
+  {
+    "id": "ep04-06",
+    "image": "/art/ep04-06.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 5,
+    "alt": "회사 유형에 따라 한 명으로 설립하거나 존속할 수 있는지 확인한다.",
+    "transcript": "주식회사, 유한회사, 유한책임회사, 합명회사, 합자회사."
+  },
+  {
+    "id": "ep04-07",
+    "image": "/art/ep04-07.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "파도유통이 500주를 받기로 하고 귤웨이브는 설립등기를 마친다.",
+    "transcript": "500주 조건으로 진행하겠습니다. 등기를 마친 날."
+  },
+  {
+    "id": "ep04-08",
+    "image": "/art/ep04-08.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "설립된 회사로 호텔과 새 납품 계약을 맺는다.",
+    "transcript": "새 계약서 확인했습니다. 첫 물량 내일 새벽 출고."
+  }
+];
+
+const companyTypes = episode4Strips.splice(5, 1)[0];
+episode4Strips.splice(4, 0, companyTypes);
+
+export const episode5Strips: Strip[] = [{
+  id: 'ep05-01', image: '/art/ep05-01.webp', width: 724, height: 2172, panelCount: 4,
+  alt: '첫 납품일 새벽, 배송 중 주스 상자가 넘어져 회사가 호텔에 예상 납품 수량을 확인한다.',
+  transcript: '첫 납품 날, 새벽. 차가 미끄러졌어요. 박스가 넘어졌습니다. 납품 수량부터 확인해서 바로 연락드리겠습니다.'
 }];
