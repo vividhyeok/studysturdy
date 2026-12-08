@@ -151,4 +151,83 @@ export const episode2Strips: Strip[] = [
   }
 ];
 
-export const episode3Strips: Strip[] = [{"id": "ep03-01", "image": "/art/ep03-01.webp", "width": 724, "height": 2172, "panelCount": 4, "alt": "도윤이 형의 가게 채무를 인수하는 대신 착즙기를 따로 살 수 있는지 묻는다", "transcript": "기계랑 가게를 주는 대신 밀린 빚은 네가 맡아. 기계만 따로 살 수 있어? 빚까지 맡겠다는 말은 못 해."}];
+export const episode3Strips: Strip[] = [
+  {
+    "id": "ep03-01",
+    "image": "/art/ep03-01.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "도윤이 형의 가게 채무를 인수하는 대신 착즙기를 따로 살 수 있는지 묻는다",
+    "transcript": "기계랑 가게를 주는 대신 밀린 빚은 네가 맡아. 기계만 따로 살 수 있어? 빚까지 맡겠다는 말은 못 해."
+  },
+  {
+    "id": "ep03-02",
+    "image": "/art/ep03-02.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "도윤은 가게 제안을 거절한다. 셋은 작은 착즙기로 납품 수량을 맞추기 어렵다는 것을 확인한다.",
+    "transcript": "그럼 가게는 안 받을게. 이 속도론 이백 병 못 맞춰."
+  },
+  {
+    "id": "ep03-03",
+    "image": "/art/ep03-03.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "동업자들이 법정 회사 형태 다섯 가지를 확인한다.",
+    "transcript": "합명회사, 합자회사, 주식회사, 유한회사, 유한책임회사."
+  },
+  {
+    "id": "ep03-04",
+    "image": "/art/ep03-04.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "합명과 합자의 무한책임사원, 합자의 유한책임사원을 비교한다.",
+    "transcript": "합자에는 책임이 출자 범위로 제한되는 사원도 있어."
+  },
+  {
+    "id": "ep03-05",
+    "image": "/art/ep03-05.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "사원의 신용을 보는 채권자와 주식 수를 묻는 투자자의 초점이 다르다.",
+    "transcript": "한쪽은 내 형편을 보고, 다른 쪽은 몇 주인지 묻네."
+  },
+  {
+    "id": "ep03-bridge",
+    "image": "/art/ep03-bridge.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 3,
+    "alt": "세 사람은 회사가 거래 주체가 되는 설비 투자 계획을 세운다.",
+    "transcript": "인적회사 · 사원의 신용. 물적회사 · 자본. 우리도 회사가 계약하는 구조를 만들자."
+  },
+  {
+    "id": "ep03-06",
+    "image": "/art/ep03-06.webp",
+    "width": 724,
+    "height": 1740,
+    "panelCount": 3,
+    "alt": "세 사람은 주식회사를 선택하고 등기 전 거래처에 상태를 정확히 알리기로 한다.",
+    "transcript": "우리가 넣는 돈으로 출발하자. 등기할 때까지 거래처엔 정확히 말하고."
+  },
+  {
+    "id": "ep03-07",
+    "image": "/art/ep03-07.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "투자자가 발행 예정 총 1,000주 중 절반에 한 주를 더 요구한다.",
+    "transcript": "총 1,000주라면 절반. 그리고 한 주 더요."
+  }
+];
+
+export const episode4Strips: Strip[] = [{
+  id: 'ep04-01', image: '/art/ep04-01.webp', width: 724, height: 2172, panelCount: 4,
+  alt: '1,000주 중 500주와 501주의 차이를 고민하는 창업자들 앞에 파도유통을 대표하는 서진이 찾아온다.',
+  transcript: '한 주 차이인데 왜 굳이 더 달래? 지분은 제 개인 이름이 아니라 파도유통이 받습니다.'
+}];
