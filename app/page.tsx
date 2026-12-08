@@ -1,2 +1,3 @@
 import Reader from './reader';
-export default function Page(){ return <Reader/> }
+import {catalog} from '../content/catalog';
+export default function Page(){ return <Reader work={catalog[0]}/> }
