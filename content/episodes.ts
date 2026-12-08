@@ -3,7 +3,7 @@ import {concepts} from './inventory';
 import {episode1Strips, episode2Strips} from './strips';
 export const series={id:'gyulwave',title:'귤웨이브',subtitle:'우리 회사의 사정',genre:'드라마 · 창업 · 법정',description:'팔리지 않는 귤로 시작한 세 사람. 첫 계약, 첫 투자, 그리고 처음 마주한 서로의 다른 얼굴. 회사라는 이름 아래, 우리는 어디까지 함께할 수 있을까.',season:1,cover:'/art/cover.webp',sourceName:'회사법_교수님_설명대로_읽기.pdf',sourceId:'libfile_b82ae3934d908191b01d3ebad0f3c3c6'};
 const rows:[string,string][]=[
-['우리 이름으로','도착한 계약서의 수신인은, 아직 세상에 없는 회사였다.'],
+['우리 이름으로','세 사람이 합의한 건 스무 병. 호텔이 일정을 잡은 건 이백 병이었다.'],
 ['남은 돈의 주인','기부할 것인가, 나눌 것인가. 매출이 생기자 세 사람의 약속이 흔들린다.'],
 ['누가 빚을 질 것인가','형의 낡은 가게를 넘겨받으라는 제안. 도윤은 계약서에서 자신의 이름을 지운다.'],
 ['절반으로는 부족해','투자자가 원한 것은 50%가 아니었다. 한 주의 차이가 회사의 관계를 바꾼다.'],

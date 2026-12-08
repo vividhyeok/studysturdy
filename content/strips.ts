@@ -1,18 +1,151 @@
-import {Strip} from './types';
-export const episode1Strips:Strip[]=[
-{id:'ep01-01',image:'/art/ep01-01.webp',width:724,height:2172,panelCount:6,alt:'작업실 앞에서 계약 이행 요청서를 발견한 세 사람. 아직 회사가 없다는 민서의 말 뒤로, 이야기는 3주 전으로 돌아간다.',transcript:'귤웨이브. 1화 · 우리 이름으로\n첫 주문이 도착한 줄 알았다.\n계약 이행 요청. 수신: 주식회사 귤웨이브.\n민서: 우린 아직 회사도 없는데?\n하은: 이름만 붙이면 회사가 되는 줄 알았어?\n3주 전.'},
-{id:'ep01-02',image:'/art/ep01-02.webp',width:724,height:2172,panelCount:3,alt:'혼자 감귤을 짜던 민서에게 하은과 도윤이 합류한다. 세 사람은 같이 벌고 같이 정하는 공동사업을 시작한다.',transcript:'혼자 팔 때는, 모든 일이 내 몫이었다.\n하은: 내가 주문이랑 정산 맡을게.\n민서: 그럼 이제 공동사업이네.\n도윤: 같이 벌고, 같이 정하는 거지.'},
-{"id": "ep01-03", "image": "/art/ep01-03.webp", "width": 724, "height": 2172, "panelCount": 3, "alt": "배송장 앞에서 계약 주체를 고민하는 세 사람. 회사 자체가 거래의 주체가 된다는 선택에 도달한다.", "transcript": "민서: 이 주문은 내 이름으로 받을까?\n하은: 우리 셋이 같이 하는데, 계약도 너 혼자 해?\n민서: 그럼 우리가 아닌, 회사가 계약하게 만들자.\n하은: 회사 자체가 거래의 주체가 되는 거지."},
-{"id": "ep01-04", "image": "/art/ep01-04.webp", "width": 724, "height": 2172, "panelCount": 3, "alt": "반값 납품을 혼자 결정하려는 민서에게 하은이 원가를 따진다. 답장을 보내려던 손이 멈춘다.", "transcript": "민서: 일단 받아. 내가 결정할게.\n첫 납품, 반값이면 계약합니다.\n하은: 원가도 안 나와. 우리 돈을 네가 혼자 정해?\n손님과의 계약만 정하면 끝일 줄 알았다."},
-{"id": "ep01-05", "image": "/art/ep01-05.webp", "width": 724, "height": 2172, "panelCount": 3, "alt": "민서가 사과하고, 세 사람은 가격 결정·역할·이익 분배에 관한 조직의 규칙을 정하기 시작한다.", "transcript": "민서: 미안. 우리 셋이 정하자.\n하은: 잘 팔리는 것만큼, 같이 일할 규칙도 필요해.\n가격 결정 / 역할 / 이익 분배.\n도윤: 회사법이 밖의 거래만 다루는 게 아니구나.\n안의 관계를 정하는 규칙. 단체법성."},
-{"id": "ep01-06", "image": "/art/ep01-06.webp", "width": 724, "height": 2172, "panelCount": 3, "alt": "법률상 임의로 바꿀 수 없는 규정과 투자·거래의 예측 가능성을 고민하는 세 사람.", "transcript": "민서: 그냥 우리끼리 편한 대로 정하면 안 돼?\n하은: 정할 수 있는 것도 있지만, 법이 못 바꾸게 한 규정도 있어.\n누가 맡든 같은 조건이 보장되나요?\n도윤: 거래하는 쪽도, 돈 넣는 쪽도 믿을 규칙이 있어야지.\n함부로 바꿀 수 없는 규칙. 강행법성."},
-{"id": "ep01-07", "image": "/art/ep01-07.webp", "width": 724, "height": 2172, "panelCount": 3, "alt": "회사 간 납품 사례와 경기·팀 운영의 비유를 통해 밖의 거래, 안의 조직, 예측 가능한 규칙의 의미를 연결한다.", "transcript": "민서: 삼성전자도 다른 회사에서 물건을 살 땐 회사가 계약하잖아.\n하은: 우리도 그런 거래의 주체를 만들자는 거야.\n거래법성.\n도윤: 경기 규칙만 알아서는 팀이 굴러가지 않네.\n밖으로는 거래. 안으로는 조직. 그리고 믿고 예측할 수 있는 규칙."},
-{"id": "ep01-08", "image": "/art/ep01-08.webp", "width": 724, "height": 2172, "panelCount": 3, "alt": "민서가 반값 계약 대신 시음용 납품을 제안하고 셋이 함께 제품을 포장한다. 도윤의 전화가 울리며 표정이 달라진다.", "transcript": "그 가격으론 어렵습니다. 대신 시음용 소량 납품은 어떠세요?\n처음으로, 혼자 정하지 않았다.\n지잉."},
-{"id": "ep01-09", "image": "/art/ep01-09.webp", "width": 724, "height": 2172, "panelCount": 3, "alt": "현재로 돌아온 세 사람. 합의한 적 없는 계약서의 연락 담당자가 도윤이라는 사실이 드러난다.", "transcript": "다시, 그날 저녁.\n민서: 그런데 이 계약은, 우리 셋이 정한 적 없잖아.\n하은: 연락 담당자… 도윤?\n사업 협력 계약서. 연락 담당자: 도윤.\n도윤: 그 돈만 들어오면, 다 괜찮아질 줄 알았어.\n다음 화에 계속."},
+import type { Strip } from './types';
+
+export const episode1Strips: Strip[] = [
+  {
+    "id": "rev01-01",
+    "image": "/art/rev01-01.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "호텔에서 들어온 200병 납품 제안",
+    "transcript": "어제 시음한 곳에서 연락 왔어. 첫 납품 200병. 단가는 절반으로 가능할까요?"
+  },
+  {
+    "id": "rev01-02",
+    "image": "/art/rev01-02.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 6,
+    "alt": "반값 주문을 받을지 원가부터 확인하는 세 사람",
+    "transcript": "그 가격이면 팔수록 손해야. 우린 아직 가격 합의도 안 했어."
+  },
+  {
+    "id": "rev01-03",
+    "image": "/art/rev01-03.webp",
+    "width": 724,
+    "height": 1780,
+    "panelCount": 4,
+    "alt": "시음용 스무 병을 역제안하고 계약자 정보를 요청받는다",
+    "transcript": "200병은 어렵습니다. 시음용 20병을 제안드립니다. 계약자 이름과 사업자 정보도 주세요."
+  },
+  {
+    "id": "rev01-bridge",
+    "image": "/art/rev01-bridge.webp",
+    "width": 724,
+    "height": 1455,
+    "panelCount": 2,
+    "alt": "민서가 계약자 이름을 고민한다",
+    "transcript": "이번에도 내 이름으로?"
+  },
+  {
+    "id": "rev01-04",
+    "image": "/art/rev01-04.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 6,
+    "alt": "회사 명의의 계약과 공동 창업자의 내부 규칙",
+    "transcript": "셋이 만들고 너 혼자 계약할 거야? 회사 만들어서 그 회사 이름으로 계약할 수 있잖아. 응. 만들고 나서."
+  },
+  {
+    "id": "rev01-05",
+    "image": "/art/rev01-05.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 5,
+    "alt": "회사의 규칙과 호텔의 선입금 조건",
+    "transcript": "역할은 정할 수 있지. 법이 꼭 지키라고 정한 규칙도 있고. 200병 맞춰주시면 선입금 가능해요."
+  },
+  {
+    "id": "rev01-06",
+    "image": "/art/rev01-06.webp",
+    "width": 724,
+    "height": 1734,
+    "panelCount": 3,
+    "alt": "도윤의 200병 제안과 밀린 월세가 드러난다",
+    "transcript": "우리, 스무 병만 제안하기로 했잖아. 선입금 준댔어. 월세가 밀렸어."
+  }
 ];
 
-export const episode2Strips: Strip[] = [{
-  id: 'ep02-01', image: '/art/ep02-01.webp', width: 724, height: 2172, panelCount: 3,
-  alt: '도윤이 밀린 월세 때문에 납품 제안서에 서명했으며 선입금은 아직 받지 않았다고 밝힌다.',
-  transcript: '도윤: 선입금을 준댔어. 공방 월세가 밀려서.\n하은: 돈은 들어왔어?\n도윤: 아직. 서명한 건 납품 제안서야.\n민서: 그럼 저쪽은 뭘 보고 우리가 계약했다고 믿은 거야?'
-}];
+export const episode2Strips: Strip[] = [
+  {
+    "id": "rev02-01",
+    "image": "/art/rev02-01.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 3,
+    "alt": "선입금이 없음을 확인하고 호텔 구매팀에 연락한다",
+    "transcript": "아직. 200병 제안서만 보냈어."
+  },
+  {
+    "id": "rev02-02",
+    "image": "/art/rev02-02.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "호텔 구매팀과 제안서에 기재된 회사명을 확인한다",
+    "transcript": "그 이름은 제가 먼저 썼어요. 선입금 없이 시음용부터 다시 얘기할까요?"
+  },
+  {
+    "id": "rev02-03",
+    "image": "/art/rev02-03.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 5,
+    "alt": "월세 정산과 기부를 두고 의견이 갈린다",
+    "transcript": "월세부터 내야 해. 난 첫 수익을 학교에 기부하고 싶었어."
+  },
+  {
+    "id": "rev02-04",
+    "image": "/art/rev02-04.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 5,
+    "alt": "제주도 감귤 행사에서 매출과 이익 분배를 구별한다",
+    "transcript": "그래도 그 수익을 도민 지분대로 나누진 않잖아."
+  },
+  {
+    "id": "rev02-05",
+    "image": "/art/rev02-05.webp",
+    "width": 724,
+    "height": 1838,
+    "panelCount": 3,
+    "alt": "배당할 수 있는 회사의 목적과 실제 배당 여부를 구별한다",
+    "transcript": "배당을 쉬는 해도 있지. 회사가 애초에 뭘 하려고 설립됐느냐는 별개야."
+  },
+  {
+    "id": "rev02-06",
+    "image": "/art/rev02-06.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 3,
+    "alt": "법인 설립 후 회사 장부를 나눠 관리하기로 한다",
+    "transcript": "영리를 목적으로 설립한 법인. 회사 이름으로 번 돈은 회사 장부에."
+  },
+  {
+    "id": "rev02-07",
+    "image": "/art/rev02-07.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "비용을 먼저 정산하기로 하고 도윤의 형에게 연락이 온다",
+    "transcript": "기부는 정산하고 여유 생기면 다시 얘기하자."
+  },
+  {
+    "id": "rev02-08",
+    "image": "/art/rev02-08.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "형이 착즙기와 가게를 넘기는 조건을 제시한다",
+    "transcript": "착즙기랑 가게, 네가 맡아라. 조건이 뭔데?"
+  },
+  {
+    "id": "rev02-09",
+    "image": "/art/rev02-09.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "형의 조건에 도윤 개인의 채무 인수가 포함돼 있다",
+    "transcript": "채무 인수인: 도윤 개인. 이 빚을… 내가 갚으라고?"
+  }
+];
