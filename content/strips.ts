@@ -453,3 +453,69 @@ export const episode6Strips: Strip[] = [
     "transcript": "우리 회사 목적에 이 일도 들어가요?"
   }
 ];
+
+export const episode7Strips: Strip[] = [
+  {
+    "id": "ep07-01",
+    "image": "/art/ep07-01.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "행사용 음료와 보냉 상자를 운송해 달라는 요청이 들어온다.",
+    "transcript": "냉장차가 취소됐어요. 음료와 보냉 상자도 같이 부탁드려요."
+  },
+  {
+    "id": "ep07-02",
+    "image": "/art/ep07-02.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "법인인 회사도 계약할 수 있지만 결혼이나 친권처럼 성질상 제한되는 일이 있다.",
+    "transcript": "회사도 계약하고 권리·의무를 질 수 있어."
+  },
+  {
+    "id": "ep07-03",
+    "image": "/art/ep07-03.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "정관의 목적을 확인하고 행사 전체 운송과 음료 납품에 필요한 운송을 구별한다.",
+    "transcript": "우리 회사 기본 규칙이야. 여기 목적 조항을 봐."
+  },
+  {
+    "id": "ep07-04",
+    "image": "/art/ep07-04.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "민법 제34조의 목적 범위에 관한 두 견해를 상담한다.",
+    "transcript": "목적 범위로 회사의 권리능력을 제한하느냐는 견해가 갈려요."
+  },
+  {
+    "id": "ep07-05",
+    "image": "/art/ep07-05.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "판례는 정관 목적에 직접 또는 간접으로 필요한 계약까지 폭넓게 본다.",
+    "transcript": "판례는 제한을 인정해요. 다만 목적을 이루는 데 직접 또는 간접으로 필요한 일까지 폭넓게 봅니다."
+  },
+  {
+    "id": "ep07-06",
+    "image": "/art/ep07-06.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "음료와 보냉 상자에 한정한 수정 운송 범위를 확인한다.",
+    "transcript": "음료와 그 보냉 상자는 옮기겠습니다. 다른 부스 전체 운송은 어렵습니다."
+  },
+  {
+    "id": "ep07-07",
+    "image": "/art/ep07-07.webp",
+    "width": 724,
+    "height": 1995,
+    "panelCount": 4,
+    "alt": "행사 납품을 마치지만 냉장차 비용이 새로 청구된다.",
+    "transcript": "냉장차 추가 운송료. 여기엔 돈이 있는데?"
+  }
+];

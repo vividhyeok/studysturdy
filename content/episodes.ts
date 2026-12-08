@@ -1,6 +1,6 @@
 import {Episode} from './types';
 import {concepts} from './inventory';
-import {episode1Strips, episode2Strips, episode3Strips, episode4Strips, episode5Strips, episode6Strips} from './strips';
+import {episode1Strips, episode2Strips, episode3Strips, episode4Strips, episode5Strips, episode6Strips, episode7Strips} from './strips';
 export const series={id:'gyulwave',title:'귤웨이브',subtitle:'우리 회사의 사정',genre:'드라마 · 창업 · 법정',description:'팔리지 않는 귤로 시작한 세 사람. 첫 계약, 첫 투자, 그리고 처음 마주한 서로의 다른 얼굴. 회사라는 이름 아래, 우리는 어디까지 함께할 수 있을까.',season:1,cover:'/art/cover.webp',sourceName:'회사법_교수님_설명대로_읽기.pdf',sourceId:'libfile_b82ae3934d908191b01d3ebad0f3c3c6'};
 const rows:[string,string][]=[
 ['우리 이름으로','세 사람이 합의한 건 스무 병. 호텔이 일정을 잡은 건 이백 병이었다.'],
@@ -41,3 +41,7 @@ episodes[4].status = 'published';
 episodes[5].strips = episode6Strips;
 episodes[5].status = 'published';
 episodes[5].plannedPanels = 31;
+
+episodes[6].strips = episode7Strips;
+episodes[6].status = 'published';
+episodes[6].plannedPanels = 28;
