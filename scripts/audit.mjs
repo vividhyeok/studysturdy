@@ -8,6 +8,6 @@ for(const name of ['types','inventory','strips','episodes']){let output=fs.readF
 const {concepts}=await import(`${dir}/inventory.mjs`);const {episodes}=await import(`${dir}/episodes.mjs`);
 assert.equal(episodes.length,20);assert.equal(new Set(concepts.map(c=>c.id)).size,concepts.length);
 for(const c of concepts){assert(c.page>=1&&c.page<=6);assert(episodes[c.episode-1]?.conceptIds.includes(c.id))}
-for(const e of episodes){assert(e.conceptIds.length>0);for(const s of e.strips){assert(fs.existsSync(`public${s.image}`),s.image);assert(s.width>0&&s.height>0&&s.panelCount>0);assert(s.transcript.trim());assert(s.alt.trim())}if(e.status==='published'){assert(e.strips.reduce((n,s)=>n+s.panelCount,0)>=30);assert(fs.existsSync(`content/reviews/episode-${e.id}.md`),'Review required')}}
+for(const e of episodes){assert(e.conceptIds.length>0);for(const s of e.strips){assert(fs.existsSync(`public${s.image}`),s.image);assert(s.width>0&&s.height>0&&s.panelCount>0);assert(s.transcript.trim());assert(s.alt.trim())}if(e.status==='published'){assert(e.strips.reduce((n,s)=>n+s.panelCount,0)>=e.plannedPanels);assert(fs.existsSync(`content/reviews/episode-${e.id}.md`),'Review required')}}
 console.log(JSON.stringify({episodes:episodes.length,sourcePages:6,inventory:concepts.length,published:episodes.filter(e=>e.status==='published').length,strips:episodes.reduce((n,e)=>n+e.strips.length,0),panels:episodes.reduce((n,e)=>n+e.strips.reduce((a,s)=>a+s.panelCount,0),0)},null,2));
 fs.rmSync(dir,{recursive:true});

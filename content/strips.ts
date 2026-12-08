@@ -378,3 +378,78 @@ export const episode5Strips: Strip[] = [
     "transcript": "변경 일정 확인했습니다. 회사 카드 승인. 가족 여행 숙소."
   }
 ];
+
+export const episode6Strips: Strip[] = [
+  {
+    "id": "ep06-01",
+    "image": "/art/ep06-01.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "가족 숙소를 회사 카드로 결제한 도윤이 회사 계좌로 돌려놓기로 한다.",
+    "transcript": "이미 빠져나갔어. 회사 계좌로 돌려놓고 기록 남겨."
+  },
+  {
+    "id": "ep06-02",
+    "image": "/art/ep06-02.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "개인 결제 반환을 확인한다. 형이 제안한 장비·재고 이전은 실행하지 않았다.",
+    "transcript": "이건 제안만 받았어. 옮긴 건 없어."
+  },
+  {
+    "id": "ep06-03",
+    "image": "/art/ep06-03.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "형의 채권자가 거래대금을 귤웨이브에 요구한다. 도윤은 서명하지 않은 제안서를 보여준다.",
+    "transcript": "나 가게 인수한다는 데 서명 안 했어."
+  },
+  {
+    "id": "ep06-04",
+    "image": "/art/ep06-04.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "법인격 형해화와 남용, 사업을 옮기는 경우의 역적용을 상담한다.",
+    "transcript": "회사가 껍데기처럼 운영됐거나 책임을 피하려 법인을 남용했다면 법인격을 부인할 수 있어요."
+  },
+  {
+    "id": "ep06-05",
+    "image": "/art/ep06-05.webp",
+    "width": 724,
+    "height": 1612,
+    "panelCount": 3,
+    "alt": "한 사람의 지배만으로는 부족하므로 계좌, 재고, 거래처와 계약을 대조하기로 한다.",
+    "transcript": "한 사람이 회사를 지배한다는 사정만으로는 부족해요."
+  },
+  {
+    "id": "ep06-06",
+    "image": "/art/ep06-06.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "회사 재고와 형의 재고를 대조한다.",
+    "transcript": "같은 공간을 잠깐 쓴 것과 사업을 통째로 가져온 건 다르지."
+  },
+  {
+    "id": "ep06-07",
+    "image": "/art/ep06-07.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "법인격 부인의 한계를 확인하고 장부를 정정한다.",
+    "transcript": "법인격을 부인하더라도 문제가 된 거래 관계에 한정됩니다."
+  },
+  {
+    "id": "ep06-08",
+    "image": "/art/ep06-08.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "지역행사 비상운송 의뢰가 들어오고 정관 목적에 관한 의문이 생긴다.",
+    "transcript": "우리 회사 목적에 이 일도 들어가요?"
+  }
+];
