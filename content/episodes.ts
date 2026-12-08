@@ -26,4 +26,5 @@ const rows:[string,string][]=[
 ];
 export const episodes:Episode[]=rows.map(([title,teaser],index)=>({id:index+1,title,teaser,plannedPanels:30,status:index===0?'preview':'draft',panels:[],strips:[],conceptIds:concepts.filter(c=>c.episode===index+1).map(c=>c.id)}));
 episodes[0].strips=episode1Strips;
+episodes[0].status='published';
 // 작화 파일을 검수한 뒤에만 strips에 등록하고, 모든 컷·대조 검수가 끝난 뒤에만 published로 전환한다.
