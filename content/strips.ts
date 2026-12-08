@@ -304,8 +304,77 @@ export const episode4Strips: Strip[] = [
 const companyTypes = episode4Strips.splice(5, 1)[0];
 episode4Strips.splice(4, 0, companyTypes);
 
-export const episode5Strips: Strip[] = [{
-  id: 'ep05-01', image: '/art/ep05-01.webp', width: 724, height: 2172, panelCount: 4,
-  alt: '첫 납품일 새벽, 배송 중 주스 상자가 넘어져 회사가 호텔에 예상 납품 수량을 확인한다.',
-  transcript: '첫 납품 날, 새벽. 차가 미끄러졌어요. 박스가 넘어졌습니다. 납품 수량부터 확인해서 바로 연락드리겠습니다.'
-}];
+export const episode5Strips: Strip[] = [
+  {
+    "id": "ep05-01",
+    "image": "/art/ep05-01.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "첫 납품일 새벽에 생긴 배송 사고",
+    "transcript": "차가 미끄러졌어요. 박스가 넘어졌습니다."
+  },
+  {
+    "id": "ep05-02",
+    "image": "/art/ep05-02.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "납품 수량을 확인하고 병을 추가 주문한다.",
+    "transcript": "지난번 용기 대금부터 정산해 주셔야죠."
+  },
+  {
+    "id": "ep05-03",
+    "image": "/art/ep05-03.webp",
+    "width": 724,
+    "height": 2102,
+    "panelCount": 4,
+    "alt": "용기 업체가 민서에게 지급을 요구하자 발주서에서 계약자를 확인한다.",
+    "transcript": "누가 연락했는지 말고 누가 계약했는지 보자. 계약 당사자: 주식회사 귤웨이브."
+  },
+  {
+    "id": "ep05-04",
+    "image": "/art/ep05-04.webp",
+    "width": 724,
+    "height": 1935,
+    "panelCount": 4,
+    "alt": "회사를 대표한 서명과 도윤 개인의 채무 인수 제안을 구별한다.",
+    "transcript": "회사를 대표해서 서명했어. 네가 개인으로 갚겠다는 약정은 없고."
+  },
+  {
+    "id": "ep05-05",
+    "image": "/art/ep05-05.webp",
+    "width": 724,
+    "height": 2107,
+    "panelCount": 4,
+    "alt": "천 원 투자 사례로 투자 손실과 회사 채무를 구별한다.",
+    "transcript": "주식회사에 천 원 넣었으면 회사가 망할 때 원칙적으로 그 투자금을 잃겠지. 회사가 갚아야 할 빚은 그대로야."
+  },
+  {
+    "id": "ep05-bridge",
+    "image": "/art/ep05-bridge.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 2,
+    "alt": "민서는 개인 송금 대신 회사 장부를 열어 처리하기로 한다.",
+    "transcript": "회사 이름으로 낸 주문이니까, 회사 장부 보고 얘기하자."
+  },
+  {
+    "id": "ep05-06",
+    "image": "/art/ep05-06.webp",
+    "width": 724,
+    "height": 1952,
+    "panelCount": 4,
+    "alt": "회사 자금으로 정산 일정을 합의하고 추가 병을 받아 납품을 수습한다.",
+    "transcript": "나머지는 금요일까지 회사에서 보내겠습니다."
+  },
+  {
+    "id": "ep05-07",
+    "image": "/art/ep05-07.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "납품 일정을 다시 잡은 뒤 도윤의 가족 숙소 결제가 회사 카드 장부에 나타난다.",
+    "transcript": "변경 일정 확인했습니다. 회사 카드 승인. 가족 여행 숙소."
+  }
+];

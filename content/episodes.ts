@@ -36,4 +36,4 @@ episodes[2].status = 'published';
 episodes[3].strips = episode4Strips;
 episodes[3].status = 'published';
 episodes[4].strips = episode5Strips;
-episodes[4].status = 'preview';
+episodes[4].status = 'published';
