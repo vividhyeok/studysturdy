@@ -121,6 +121,7 @@ export const episode2Strips: Strip[] = [
     "alt": "법인 설립 후 회사 장부를 나눠 관리하기로 한다",
     "transcript": "영리를 목적으로 설립한 법인. 회사 이름으로 번 돈은 회사 장부에."
   },
+{"id": "rev02-bridge", "image": "/art/rev02-bridge.webp", "width": 724, "height": 2172, "panelCount": 3, "alt": "세 사람이 회사 설립 준비와 현재의 공동 작업을 구별한다", "transcript": "모여서 일한다고 다 회사가 되는 건 아니네. 사단성. 법인성. 오늘은 준비까지만."},
   {
     "id": "rev02-07",
     "image": "/art/rev02-07.webp",
@@ -149,3 +150,5 @@ export const episode2Strips: Strip[] = [
     "transcript": "채무 인수인: 도윤 개인. 이 빚을… 내가 갚으라고?"
   }
 ];
+
+export const episode3Strips: Strip[] = [{"id": "ep03-01", "image": "/art/ep03-01.webp", "width": 724, "height": 2172, "panelCount": 4, "alt": "도윤이 형의 가게 채무를 인수하는 대신 착즙기를 따로 살 수 있는지 묻는다", "transcript": "기계랑 가게를 주는 대신 밀린 빚은 네가 맡아. 기계만 따로 살 수 있어? 빚까지 맡겠다는 말은 못 해."}];
