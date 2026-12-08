@@ -519,3 +519,135 @@ export const episode7Strips: Strip[] = [
     "transcript": "냉장차 추가 운송료. 여기엔 돈이 있는데?"
   }
 ];
+
+export const episode8Strips: Strip[] = [
+  {
+    "id": "ep08-01",
+    "image": "/art/ep08-01.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 5,
+    "alt": "운송료 청구서 옆에 놓인 통장과 장부",
+    "transcript": "냉장차 운송료가 청구된다. 장부의 자본금은 500만 원이지만 통장 잔액은 다르다."
+  },
+  {
+    "id": "ep08-02",
+    "image": "/art/ep08-02.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "거래처에 외상 결제 일정을 전하는 세 사람",
+    "transcript": "회사의 재산과 현금을 확인한 뒤 결제 일정을 알려주기로 한다."
+  },
+  {
+    "id": "ep08-03",
+    "image": "/art/ep08-03.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "회사의 지급 약속을 떠올리는 민서",
+    "transcript": "거래처가 지급받을 돈은 회사가 갚을 수 있는지 확인해야 한다."
+  },
+  {
+    "id": "ep08-04",
+    "image": "/art/ep08-04.webp",
+    "width": 724,
+    "height": 1160,
+    "panelCount": 2,
+    "alt": "하은이 설립 때 정한 자본금 자료를 펼친다",
+    "transcript": "설립 시 자본금을 확정하고, 회사 재산이 자본금에 대응하도록 지키는 원칙이 있으며, 자본금을 임의로 바꾸지 않는다."
+  },
+  {
+    "id": "ep08-05",
+    "image": "/art/ep08-05.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "현금 수지와 자본금 자료를 나란히 둔 책상",
+    "transcript": "영업손실 자체로 위법한 것은 아니고 법정 절차를 거쳐 증자 또는 감자를 할 수 있다."
+  },
+  {
+    "id": "ep08-06",
+    "image": "/art/ep08-06.webp",
+    "width": 724,
+    "height": 1540,
+    "panelCount": 3,
+    "alt": "세 사람이 운송비 결제 일정을 정한다",
+    "transcript": "현금 흐름을 확인해 이번 주와 다음 주의 지급 일정을 전달하고 운영비 자료도 펼친다."
+  },
+  {
+    "id": "ep08-07",
+    "image": "/art/ep08-07.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "임차인란의 도윤 이름을 확인하는 세 사람",
+    "transcript": "작업실 임대차계약은 회사 설립 전에 체결됐고 임차인은 도윤 개인이다."
+  }
+];
+
+export const episode9Strips: Strip[] = [
+  {
+    "id": "ep09-01",
+    "image": "/art/ep09-01.webp",
+    "width": 724,
+    "height": 1667,
+    "panelCount": 3,
+    "alt": "도윤 이름이 적힌 작업실 계약서",
+    "transcript": "도윤 개인이 먼저 빌린 작업실이다. 하은이 임대계약서와 별개인 설립 문서를 펼친다."
+  },
+  {
+    "id": "ep09-02",
+    "image": "/art/ep09-02.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "작업실 벽에 붙인 설립 날짜 순서",
+    "transcript": "임대계약, 정관 작성, 첫 주식 인수, 납입, 등기를 순서대로 놓는다."
+  },
+  {
+    "id": "ep09-03",
+    "image": "/art/ep09-03.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "설립 중 회사의 성립 시기를 비교하는 사람들",
+    "transcript": "정관 작성 시점, 전체 주식 인수 시점, 발기인 첫 주식 인수 시점을 비교한다."
+  },
+  {
+    "id": "ep09-04",
+    "image": "/art/ep09-04.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "발기인 첫 주식 인수에 관한 판례 기준",
+    "transcript": "판례는 정관을 작성하고 발기인이 적어도 한 주를 인수한 때를 기준으로 본다."
+  },
+  {
+    "id": "ep09-05",
+    "image": "/art/ep09-05.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "주식 인수서와 납입 영수증 비교",
+    "transcript": "주식 인수와 실제 납입은 구별된다."
+  },
+  {
+    "id": "ep09-06",
+    "image": "/art/ep09-06.webp",
+    "width": 724,
+    "height": 2172,
+    "panelCount": 4,
+    "alt": "설립등기 표시를 붙이는 하은",
+    "transcript": "법적 보호의 기준 시점을 따지듯 살펴본다. 설립 중 회사와 등기 후 회사의 성립 시점은 다르다."
+  },
+  {
+    "id": "ep09-07",
+    "image": "/art/ep09-07.webp",
+    "width": 724,
+    "height": 1472,
+    "panelCount": 3,
+    "alt": "도윤에게 걸려온 임대인의 전화",
+    "transcript": "임대인은 계약 명의가 도윤인데 왜 회사에서만 연락하냐고 묻는다."
+  }
+];
